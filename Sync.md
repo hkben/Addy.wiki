@@ -60,4 +60,28 @@ https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/s3-example-pho
 
 
 # Google Drive
-Coming soon!
+
+## How to set up your own Google API for build?
+
+1. Go To https://console.cloud.google.com and create a new project
+
+2. Go to APIs & Services , Enable Google Drive API
+
+3. Create Oauth client Id credentials, select Web application as Application type
+
+4. Add RedirectURL on Authorised redirect URIs (You can get RedirectURL on Information Page)
+
+5. Create credentials.ts with client Id and Secret at the root of the project directory
+`export const clientId =
+  'xxxxxx';
+export const clientSecret = 'xxxx';
+`
+
+
+
+
+
+
+
+
+
