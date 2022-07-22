@@ -72,10 +72,10 @@ https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/s3-example-pho
 4. Add RedirectURL on Authorised redirect URIs (You can get RedirectURL on Information Page)
 
 5. Create credentials.ts with client Id and Secret at the root of the project directory
-``export const clientId =
-  'xxxxxx';
+```typescript
+export const clientId = 'xxxxxx';
 export const clientSecret = 'xxxx';
-``
+```
 
 
 
